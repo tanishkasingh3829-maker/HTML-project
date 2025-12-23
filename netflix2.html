@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Netflix India – Watch TV Shows Online</title>
+
+<link rel="icon" href="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Netflix Sans, Arial, Helvetica, sans-serif;
+}
+
+body{
+  background:#000;
+  color:#fff;
+}
+
+/* HERO */
+.hero{
+  height:100vh;
+  background:
+  linear-gradient(to top, rgba(0,0,0,.9), rgba(0,0,0,.4)),
+  url("https://assets.nflxext.com/ffe/siteui/vlv3/25d832d9-f56e-49a7-b583-581ad7b8bc3e/dc3ff95b-e59b-4da1-9132-c582f5ea1820/IN-en-20240513-popsignuptwoweeks-perspective_alpha_website_medium.jpg")
+  center/cover no-repeat;
+}
+
+.nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:25px 60px;
+}
+
+.nav img{
+  width:150px;
+}
+
+.nav button{
+  background:#e50914;
+  color:#fff;
+  border:none;
+  padding:8px 18px;
+  font-size:16px;
+  border-radius:4px;
+  cursor:pointer;
+}
+
+/* HERO TEXT */
+.hero-content{
+  text-align:center;
+  max-width:850px;
+  margin:auto;
+  margin-top:160px;
+}
+
+.hero-content h1{
+  font-size:3.3rem;
+  font-weight:800;
+}
+
+.hero-content h2{
+  font-size:1.6rem;
+  margin:15px 0;
+}
+
+.hero-content p{
+  font-size:1.2rem;
+}
+
+.email-box{
+  margin-top:25px;
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+
+.email-box input{
+  padding:15px;
+  width:350px;
+  border:none;
+  font-size:16px;
+}
+
+.email-box button{
+  background:#e50914;
+  color:#fff;
+  border:none;
+  padding:15px 25px;
+  font-size:18px;
+  cursor:pointer;
+}
+
+/* INFO SECTIONS */
+.section{
+  border-top:8px solid #222;
+  padding:70px 8%;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+}
+
+.section-text{
+  max-width:520px;
+}
+
+.section-text h1{
+  font-size:3rem;
+}
+
+.section-text p{
+  font-size:1.4rem;
+  margin-top:15px;
+}
+
+/* CONTENT ROWS */
+.rows{
+  border-top:8px solid #222;
+  padding:60px 5%;
+}
+
+.row{
+  margin-bottom:40px;
+}
+
+.row h2{
+  margin-bottom:15px;
+  font-size:1.8rem;
+}
+
+.row-posters{
+  display:flex;
+  gap:15px;
+  overflow-x:auto;
+  padding-bottom:10px;
+}
+
+.row-posters::-webkit-scrollbar{
+  display:none;
+}
+
+.poster{
+  min-width:200px;
+  height:300px;
+  border-radius:8px;
+  overflow:hidden;
+  position:relative;
+  cursor:pointer;
+  transition:transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.poster img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+.poster:hover{
+  transform:scale(1.15);
+  z-index:10;
+  box-shadow:0 15px 40px rgba(0,0,0,0.8);
+}
+
+.poster-title{
+  position:absolute;
+  bottom:0;
+  width:100%;
+  padding:10px;
+  background:linear-gradient(to top, rgba(0,0,0,.9), transparent);
+  font-size:1rem;
+  font-weight:bold;
+}
+
+/* FAQ */
+.faq{
+  border-top:8px solid #222;
+  padding:70px 12%;
+}
+
+.faq h1{
+  text-align:center;
+  font-size:3rem;
+  margin-bottom:30px;
+}
+
+.faq-item{
+  background:#303030;
+  margin-bottom:10px;
+  cursor:pointer;
+}
+
+.faq-question{
+  padding:20px;
+  font-size:1.5rem;
+  display:flex;
+  justify-content:space-between;
+}
+
+.faq-answer{
+  display:none;
+  padding:20px;
+  border-top:1px solid #000;
+  font-size:1.3rem;
+}
+
+/* FOOTER */
+footer{
+  border-top:8px solid #222;
+  padding:50px;
+  color:#777;
+  text-align:center;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .section{
+    flex-direction:column;
+    text-align:center;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="nav">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg">
+    <button>Sign In</button>
+  </div>
+
+  <div class="hero-content">
+    <h1>Unlimited movies, TV shows and more</h1>
+    <h2>Watch anywhere. Cancel anytime.</h2>
+    <p>Ready to watch? Enter your email to create or restart your membership.</p>
+
+    <div class="email-box">
+      <input type="email" placeholder="Email address">
+      <button>Get Started <i class="fa-solid fa-chevron-right"></i></button>
+    </div>
+  </div>
+</div>
+
+<!-- ROWS -->
+<div class="rows">
+
+  <div class="row">
+    <h2>Trending Now</h2>
+    <div class="row-posters">
+        
+      <div class="poster"><img src="https://th.bing.com/th/id/R.a4d953164c6d3c3f174cac35deaa8d25?rik=IfEQFIpC36Zx0w&riu=http%3a%2f%2fwww.slashfilm.com%2fwp%2fwp-content%2fimages%2fstranger-things-1.jpg&ehk=4Ze%2bL3r5gM%2b7GgdQywfHdjFI%2fUJPBMgU6fBiFVFUwwo%3d&risl=1&pid=ImgRaw&r=0"><div class="poster-title">Stranger Things</div></div>
+      <div class="poster"><img src="https://image.tmdb.org/t/p/w500/ekZobS8isE6mA53RAiGDG93hBxL.jpg"><div class="poster-title">Lucifer</div></div>
+      <div class="poster"><img src="https://resizing.flixster.com/HQgL4VLnuy8wSJO5u_3oUalaXCE=/ems.cHJkLWVtcy1hc3NldHMvdHZzZWFzb24vMjlhMDk2ZWYtY2YyZi00MGNlLThjZTMtYWQzNjAwMDYwYzVlLmpwZw=="><div class="poster-title">Wednesday</div></div>
+      <div class="poster"><img src="https://image.tmdb.org/t/p/w500/34nDCQZwaEvsy4CFO5hkGRFDCVU.jpg"><div class="poster-title">The Tomorrow War</div></div>
+      <div class="poster"><img src="https://m.media-amazon.com/images/S/pv-target-images/1545c1c1c89d476d35029056ddb248ebb9523acf7488250d0370e8a8fa5e40ad.jpg"><div class="poster-title">The Vampire Diaries</div>
+    </div>
+  </div>
+
+  <div class="row">
+    <h2>Popular on Netflix</h2>
+    <div class="row-posters">
+      <div class="poster"><img src="https://image.tmdb.org/t/p/w500/qNBAXBIQlnOThrVvA6mA2B5ggV6.jpg"><div class="poster-title">Mario Bros</div></div>
+      <div class="poster"><img src="https://image.tmdb.org/t/p/w500/rgHWkZVyvxMBOSYgj585pIx6qAn.jpg"><div class="poster-title">Naruto</div></div>
+      <div class="poster"><img src="https://image.tmdb.org/t/p/w500/5VltHQJXdmbSD6gEJw3R8R1Kbmc.jpg"><div class="poster-title">Lucifer</div></div>
+      <div class="poster"><img src="https://images.wallpapersden.com/image/download/narcos-hd-poster_bWVmbGuUmZqaraWkpJRobWllrWdma2VnZWdm.jpg"><div class="poster-title">Narcos</div></div>
+    </div>
+  </div>
+
+  <div class="row">
+    <h2>New Releases</h2>
+    <div class="row-posters">
+      <div class="poster"><img src="https://image.tmdb.org/t/p/w500/8cdWjvZQUExUUTzyp4t6EDMubfO.jpg"><div class="poster-title">Deadpool Wolverine</div></div>
+      <div class="poster"><img src="https://image.tmdb.org/t/p/w500/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg"><div class="poster-title">spiderman</div></div>
+      <div class="poster"><img src="https://assets.glamour.de/photos/65ccc0c06e038b081235e1b4/16:9/w_1280,c_limit/140224-Damsel-Millie-Bobby-Brown-Netflix-Aufmacher.JPG"><div class="poster-title">Damsel</div></div>
+    </div>
+  </div>
+
+</div>
+
+<!-- FAQ -->
+<div class="faq">
+  <h1>Frequently Asked Questions</h1>
+
+  <div class="faq-item">
+    <div class="faq-question">What is Netflix? <span>+</span></div>
+    <div class="faq-answer">Netflix is a streaming service offering movies, TV shows and more.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-question">How much does Netflix cost? <span>+</span></div>
+    <div class="faq-answer">Watch Netflix on your phone, tablet, laptop, and TV.</div>
+  </div>
+</div>
+
+<footer>
+  © 2025 Netflix Clone • Educational Project
+</footer>
+
+<script>
+document.querySelectorAll(".faq-item").forEach(item=>{
+  item.onclick=()=>{
+    const ans=item.querySelector(".faq-answer");
+    ans.style.display=ans.style.display==="block"?"none":"block";
+  }
+});
+</script>
+
+</body>
+</html>
+ 
